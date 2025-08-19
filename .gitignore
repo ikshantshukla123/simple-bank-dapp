@@ -1,0 +1,28 @@
+# 🔑 Environment variables
+.env
+
+# ⚠️ Never commit private keys or RPC configs
+*.key
+*.pem
+*.p12
+*.secret
+*.env.local
+
+# 📦 Node & Foundry stuff
+node_modules/
+lib/
+out/
+cache/
+broadcast/
+
+# 🗑 Logs & temp
+*.log
+*.tmp
+
+# 🧪 Test artifacts
+coverage/
+coverage.json
+
+# 💻 Mac / OS files
+.DS_Store
+
